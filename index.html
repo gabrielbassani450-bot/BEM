@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência Criativa Web</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__logo">
+                <h1>Agência Criativa Web</h1>
+            </div>
+            <nav class="nav">
+                <ul class="nav__menu">
+                    <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="#sobre" class="nav__link">Sobre Nós</a></li>
+                    <li class="nav__item"><a href="#servicos" class="nav__link">Serviços</a></li>
+                    <li class="nav__item"><a href="#depoimentos" class="nav__link">Depoimentos</a></li>
+                    <li class="nav__item"><a href="#contato" class="nav__link">Contato</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="hamburger__line"></span>
+                    <span class="hamburger__line"></span>
+                    <span class="hamburger__line"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="banner">
+        <div class="container banner__container">
+            <h2 class="banner__title">Bem-vindo à Agência Criativa Web</h2>
+            <p class="banner__text">Transformamos ideias em experiências digitais incríveis. Seu parceiro em design e desenvolvimento web.</p>
+            <a href="#contato" class="btn">Entre em Contato</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre">
+        <div class="container sobre__container">
+            <h2 class="section__title">Sobre Nós</h2>
+            <p class="sobre__text">Somos uma agência especializada em design digital, focada em criar soluções inovadoras e personalizadas para nossos clientes. Nossos valores incluem criatividade, qualidade e compromisso com resultados.</p>
+            <img src="https://via.placeholder.com/600x400?text=Sobre+Nos" alt="Equipe da Agência" srcset="https://via.placeholder.com/300x200?text=Sobre+Nos 300w, https://via.placeholder.com/600x400?text=Sobre+Nos 600w" class="sobre__image">
+        </div>
+    </section>
+
+    <section id="servicos" class="servicos">
+        <div class="container servicos__container">
+            <h2 class="section__title">Nossos Serviços</h2>
+            <div class="servicos__grid">
+                <div class="servico">
+                    <h3 class="servico__title">Design Gráfico</h3>
+                    <p class="servico__description">Criamos identidades visuais marcantes e materiais gráficos para sua marca.</p>
+                </div>
+                <div class="servico">
+                    <h3 class="servico__title">Desenvolvimento Web</h3>
+                    <p class="servico__description">Desenvolvemos sites responsivos e funcionais com as melhores tecnologias.</p>
+                </div>
+                <div class="servico">
+                    <h3 class="servico__title">Branding</h3>
+                    <p class="servico__description">Ajudamos a construir e fortalecer a imagem da sua marca no mercado.</p>
+                </div>
+                <div class="servico">
+                    <h3 class="servico__title">Marketing Digital</h3>
+                    <p class="servico__description">Estratégias eficazes para aumentar sua presença online e engajar seu público.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="depoimentos">
+        <div class="container depoimentos__container">
+            <h2 class="section__title">Depoimentos</h2>
+            <div class="depoimento">
+                <p class="depoimento__text">"A Agência Criativa Web transformou nosso site em uma obra-prima. Recomendo!"</p>
+                <cite class="depoimento__cite">- João Silva, CEO da TechCorp</cite>
+            </div>
+            <div class="depoimento">
+                <p class="depoimento__text">"Profissionais incríveis, atendimento de primeira. Resultados além das expectativas."</p>
+                <cite class="depoimento__cite">- Maria Oliveira, Empreendedora</cite>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contato">
+        <div class="container contato__container">
+            <h2 class="section__title">Contato</h2>
+            <div class="contato__info">
+                <p><strong>Endereço:</strong> Rua Fictícia, 123 - Cidade, Estado</p>
+                <p><strong>Telefone:</strong> (11) 99999-9999</p>
+                <p><strong>E-mail:</strong> contato@agenciacriativaweb.com</p>
+            </div>
+            <form class="form-contato">
+                <input type="text" placeholder="Nome" required class="form-contato__input">
+                <input type="email" placeholder="E-mail" required class="form-contato__input">
+                <textarea placeholder="Mensagem" required class="form-contato__textarea"></textarea>
+                <button type="submit" class="btn">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <p>&copy; 2023 Agência Criativa Web. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav__menu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('nav__menu--active');
+        });
+    </script>
+</body>
+</html>
